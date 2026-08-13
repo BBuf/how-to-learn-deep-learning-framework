@@ -21,4 +21,4 @@ Legacy learning archive. The repository remains public for reference, with Engli
 
 ## Star History
 
-[![Star History Chart](https://api.star-history.com/svg?repos=BBuf/how-to-learn-deep-learning-framework&type=Date)](https://star-history.com/#BBuf/how-to-learn-deep-learning-framework&Date)
+[![Star History Chart](https://star-history.dera.page/svg?repos=BBuf/how-to-learn-deep-learning-framework&type=Date)](https://star-history.dera.page/#BBuf/how-to-learn-deep-learning-framework&Date)
