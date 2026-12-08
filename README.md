@@ -16,6 +16,8 @@ This repository collects resources and notes about PyTorch, OneFlow, TorchScript
 
 - [Tensor views, offsets and implicit copies](notes/tensor-storage.md) — predict which transformations share a storage allocation.
 
+- [Reverse-mode differentiation across a branch](notes/autograd-vjp.md) — check a non-scalar backward pass and leaf gradient accumulation by hand.
+
 ## Related Repositories
 
 - CUDA and GPU optimization: https://github.com/BBuf/how-to-optim-algorithm-in-cuda
