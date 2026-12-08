@@ -28,6 +28,8 @@ This repository collects resources and notes about PyTorch, OneFlow, TorchScript
 
 - [Inspect graph breaks and guard-triggered recompilation](notes/dynamo-capture.md) — count captured graphs and compare eager values before choosing a backend.
 
+- [Move a traced model to an export shape contract](notes/export-shapes.md) — check which inputs a saved graph is allowed to accept.
+
 ## Related Repositories
 
 - CUDA and GPU optimization: https://github.com/BBuf/how-to-optim-algorithm-in-cuda
