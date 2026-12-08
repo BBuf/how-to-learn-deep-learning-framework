@@ -26,6 +26,8 @@ This repository collects resources and notes about PyTorch, OneFlow, TorchScript
 
 - [Activation checkpointing under stochastic layers](notes/activation-checkpoint.md) — compare outputs and gradients with the same RNG state.
 
+- [Inspect graph breaks and guard-triggered recompilation](notes/dynamo-capture.md) — count captured graphs and compare eager values before choosing a backend.
+
 ## Related Repositories
 
 - CUDA and GPU optimization: https://github.com/BBuf/how-to-optim-algorithm-in-cuda
