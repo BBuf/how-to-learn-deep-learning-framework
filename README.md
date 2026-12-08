@@ -48,6 +48,8 @@ This repository collects resources and notes about PyTorch, OneFlow, TorchScript
 
 - [Normalize uneven DDP batches by global sample count](notes/ddp-normalization.md) — test two real Gloo ranks against a single global loss.
 
+- [Check AdamW resume with stochastic layers](notes/optimizer-resume.md) — test optimizer moments and RNG continuity over multiple steps.
+
 ## Related Repositories
 
 - CUDA and GPU optimization: https://github.com/BBuf/how-to-optim-algorithm-in-cuda
