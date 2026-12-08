@@ -18,6 +18,8 @@ This repository collects resources and notes about PyTorch, OneFlow, TorchScript
 
 - [Reverse-mode differentiation across a branch](notes/autograd-vjp.md) — check a non-scalar backward pass and leaf gradient accumulation by hand.
 
+- [Grad-CAM without module backward hooks](notes/grad-cam.md) — capture one activation and verify the selected class's gradient weights.
+
 ## Related Repositories
 
 - CUDA and GPU optimization: https://github.com/BBuf/how-to-optim-algorithm-in-cuda
