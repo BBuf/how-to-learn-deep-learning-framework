@@ -50,6 +50,8 @@ This repository collects resources and notes about PyTorch, OneFlow, TorchScript
 
 - [Check AdamW resume with stochastic layers](notes/optimizer-resume.md) — test optimizer moments and RNG continuity over multiple steps.
 
+- [Check incremental inference with MindSpore cache metadata](notes/mindspore-kv-cache.md) — match full-prefix attention across interleaved requests, page boundaries and slot reuse.
+
 ## Related Repositories
 
 - CUDA and GPU optimization: https://github.com/BBuf/how-to-optim-algorithm-in-cuda
