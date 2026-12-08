@@ -22,6 +22,8 @@ This repository collects resources and notes about PyTorch, OneFlow, TorchScript
 
 - [Shard an iterable input across workers and ranks](notes/iterable-sharding.md) — detect omissions and duplicates by sample ID.
 
+- [Inspect module state and take a durable snapshot](notes/module-state.md) — distinguish optimizer parameters, buffers and storage aliases.
+
 ## Related Repositories
 
 - CUDA and GPU optimization: https://github.com/BBuf/how-to-optim-algorithm-in-cuda
