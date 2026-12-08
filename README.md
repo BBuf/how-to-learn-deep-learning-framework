@@ -36,6 +36,8 @@ This repository collects resources and notes about PyTorch, OneFlow, TorchScript
 
 - [Reconstruct a global matmul from its SBP layout](notes/oneflow-sbp.md) — tell when a shard is final and when a reduction must precede a nonlinearity.
 
+- [Read a compiled OneFlow plan by register ID](notes/oneflow-job-plan.md) — reconstruct fan-out edges independent of task serialization order.
+
 ## Related Repositories
 
 - CUDA and GPU optimization: https://github.com/BBuf/how-to-optim-algorithm-in-cuda
