@@ -10,6 +10,10 @@ This repository collects resources and notes about PyTorch, OneFlow, TorchScript
 - OneFlow internals: execution model, operators, distributed tensors, runtime, VM, and CUDA kernels.
 - ML systems engineering: framework architecture, operator implementation, and training/runtime optimization.
 
+## Learning guides
+
+- [Where to start and which release to read](notes/reading-map.md) — find the historical articles and choose a reproducible source baseline.
+
 ## Related Repositories
 
 - CUDA and GPU optimization: https://github.com/BBuf/how-to-optim-algorithm-in-cuda
@@ -17,7 +21,7 @@ This repository collects resources and notes about PyTorch, OneFlow, TorchScript
 
 ## Status
 
-Legacy learning archive. The repository remains public for reference, with English public-facing documentation going forward.
+The historical reading lists remain available. New public-facing guides are written in English and identify the release or source revision they describe.
 
 ## Star History
 
