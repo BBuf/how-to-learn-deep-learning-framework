@@ -14,6 +14,8 @@ This repository collects resources and notes about PyTorch, OneFlow, TorchScript
 
 - [Where to start and which release to read](notes/reading-map.md) — find the historical articles and choose a reproducible source baseline.
 
+- [Tensor views, offsets and implicit copies](notes/tensor-storage.md) — predict which transformations share a storage allocation.
+
 ## Related Repositories
 
 - CUDA and GPU optimization: https://github.com/BBuf/how-to-optim-algorithm-in-cuda
