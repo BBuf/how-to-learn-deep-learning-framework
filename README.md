@@ -30,6 +30,8 @@ This repository collects resources and notes about PyTorch, OneFlow, TorchScript
 
 - [Move a traced model to an export shape contract](notes/export-shapes.md) — check which inputs a saved graph is allowed to accept.
 
+- [Register a differentiable operator with a fake kernel](notes/custom-operator.md) — use opcheck for integration and gradcheck for mathematical accuracy.
+
 ## Related Repositories
 
 - CUDA and GPU optimization: https://github.com/BBuf/how-to-optim-algorithm-in-cuda
