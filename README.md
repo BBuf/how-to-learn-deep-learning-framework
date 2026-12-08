@@ -32,6 +32,8 @@ This repository collects resources and notes about PyTorch, OneFlow, TorchScript
 
 - [Register a differentiable operator with a fake kernel](notes/custom-operator.md) — use opcheck for integration and gradcheck for mathematical accuracy.
 
+- [Follow a OneFlow ReLU through dispatch](notes/oneflow-dispatch.md) — locate the first layer that can explain a shape, locality or backend error.
+
 ## Related Repositories
 
 - CUDA and GPU optimization: https://github.com/BBuf/how-to-optim-algorithm-in-cuda
