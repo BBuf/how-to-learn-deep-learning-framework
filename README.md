@@ -44,6 +44,8 @@ This repository collects resources and notes about PyTorch, OneFlow, TorchScript
 
 - [Verify fold and unfold operator alignment](notes/oneflow-fold.md) — detect silently dropped overlaps and incorrect backward accumulation.
 
+- [Trace autocast, gradient scaling and clipping](notes/amp-precision.md) — verify the effective-batch gradient and the scale at each operation.
+
 ## Related Repositories
 
 - CUDA and GPU optimization: https://github.com/BBuf/how-to-optim-algorithm-in-cuda
