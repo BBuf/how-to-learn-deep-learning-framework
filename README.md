@@ -34,6 +34,8 @@ This repository collects resources and notes about PyTorch, OneFlow, TorchScript
 
 - [Follow a OneFlow ReLU through dispatch](notes/oneflow-dispatch.md) — locate the first layer that can explain a shape, locality or backend error.
 
+- [Reconstruct a global matmul from its SBP layout](notes/oneflow-sbp.md) — tell when a shard is final and when a reduction must precede a nonlinearity.
+
 ## Related Repositories
 
 - CUDA and GPU optimization: https://github.com/BBuf/how-to-optim-algorithm-in-cuda
