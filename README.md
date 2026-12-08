@@ -42,6 +42,8 @@ This repository collects resources and notes about PyTorch, OneFlow, TorchScript
 
 - [Audit OneEmbedding lookups after a restore](notes/oneflow-embedding.md) — distinguish request positions from keys and restore historical hits and misses.
 
+- [Verify fold and unfold operator alignment](notes/oneflow-fold.md) — detect silently dropped overlaps and incorrect backward accumulation.
+
 ## Related Repositories
 
 - CUDA and GPU optimization: https://github.com/BBuf/how-to-optim-algorithm-in-cuda
