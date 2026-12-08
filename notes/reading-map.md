@@ -1,13 +1,13 @@
 # Reading the framework archives in December 2026
 
-The [January–March 2024 reading list](https://github.com/BBuf/how-to-learn-deep-learning-framework/blob/c6b23da263099b5fe8cfbb63695678c9d75a5b62/README.md) is the original subject index. It preserves the authors' Chinese titles and links to Zhihu, WeChat, CNBlogs and personal sites. Start there if a translated title or a moved article is hard to find.
+Start with the [original 106 bookmarks](../readings/original-collection.md) for the Chinese columns on PyTorch, OneFlow and MindSpore. The [2024–2026 article collection](../readings/2024-2026.md) follows the same subjects into contemporary frameworks. Use the source baselines below when reproducing the examples.
 
 | Question | Starting material | What to follow in code |
 | --- | --- | --- |
-| Who owns a tensor's storage? | [PyTorch tensor views, allocator and memory snapshot articles](https://github.com/BBuf/how-to-learn-deep-learning-framework/blob/c6b23da263099b5fe8cfbb63695678c9d75a5b62/README.md#pytorch) | Separate a view's size, stride and offset from the allocation containing its values. Distinguish live allocations from cached capacity. |
+| Who owns a tensor's storage? | [PyTorch tensor views, allocator and memory snapshot articles](../readings/original-collection.md#pytorch) | Separate a view's size, stride and offset from the allocation containing its values. Distinguish live allocations from cached capacity. |
 | How does a Python operator become a kernel? | [BBuf's walkthrough of a OneFlow tensor operation](https://cloud.tencent.com/developer/article/1942121) | Follow ReLU through its functor and interpreter. Inspect the kernel registration and its device/dtype predicate before picking a backend implementation. |
 | What does a distributed graph execute? | [Zhou Zekai, From Job to Plan](https://www.cnblogs.com/zzk0/p/15222259.html) | A logical graph describes operators and tensors. Look in the generated plan for device placement, physical tasks and registers carrying values between them. |
-| Which Python behavior does a compiler capture? | [Original TorchScript, Dynamo and AOTAutograd readings](https://github.com/BBuf/how-to-learn-deep-learning-framework/blob/c6b23da263099b5fe8cfbb63695678c9d75a5b62/README.md#pytorch) | Decide whether you need an eager interpreter, a compiler that can fall back to Python, or a complete graph for deployment. |
+| Which Python behavior does a compiler capture? | [Original TorchScript, Dynamo and AOTAutograd readings](../readings/original-collection.md#pytorch) | Decide whether you need an eager interpreter, a compiler that can fall back to Python, or a complete graph for deployment. |
 
 ## Select a baseline before debugging
 
