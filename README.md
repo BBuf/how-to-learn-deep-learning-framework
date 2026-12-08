@@ -40,6 +40,8 @@ This repository collects resources and notes about PyTorch, OneFlow, TorchScript
 
 - [Debug a gather across distributed table shards](notes/oneflow-gather.md) — check index rank, shard offsets and repeated IDs against a dense lookup.
 
+- [Audit OneEmbedding lookups after a restore](notes/oneflow-embedding.md) — distinguish request positions from keys and restore historical hits and misses.
+
 ## Related Repositories
 
 - CUDA and GPU optimization: https://github.com/BBuf/how-to-optim-algorithm-in-cuda
