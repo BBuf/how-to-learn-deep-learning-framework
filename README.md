@@ -24,6 +24,8 @@ This repository collects resources and notes about PyTorch, OneFlow, TorchScript
 
 - [Inspect module state and take a durable snapshot](notes/module-state.md) — distinguish optimizer parameters, buffers and storage aliases.
 
+- [Activation checkpointing under stochastic layers](notes/activation-checkpoint.md) — compare outputs and gradients with the same RNG state.
+
 ## Related Repositories
 
 - CUDA and GPU optimization: https://github.com/BBuf/how-to-optim-algorithm-in-cuda
