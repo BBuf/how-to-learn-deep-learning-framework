@@ -4,6 +4,14 @@ Learning notes for deep learning framework internals.
 
 This repository collects resources and notes about PyTorch, OneFlow, TorchScript, distributed training, autograd, memory management, operator development, and framework-level performance optimization.
 
+## Three PyTorch experiments to run in order
+
+1. [Inspect a shared allocation](notes/tensor-storage.md). Change one element of a tensor slice and predict which entry in the base tensor changes.
+2. [Follow a backward pass](notes/autograd-vjp.md). Compute a vector–Jacobian product by hand, then check what two calls to `backward` leave in the gradient buffer.
+3. [Reconcile two DDP ranks](notes/ddp-normalization.md). Give each rank a different number of samples and compare its gradient with the one computed over the global batch.
+
+[![A three-by-four tensor and its two-by-two slice share storage. The slice starts at offset 5 with strides 4 and 1.](notes/tensor-storage-views.png)](notes/tensor-storage.md)
+
 ## Focus Areas
 
 - PyTorch internals: autograd, CUDA extension, data loading, memory management, AMP, TorchScript, Dynamo, AOTAutograd, and performance tuning.
