@@ -21,6 +21,7 @@ This repository collects resources and notes about PyTorch, OneFlow, TorchScript
 ## Article collections
 
 - [Original PyTorch (49), OneFlow (56) and MindSpore (1) bookmarks](readings/original-collection.md) — Chinese source-reading columns, authors’ sites and early framework design articles.
+- [Framework internals on Zhihu](readings/zhihu-framework-internals.md) — annotated source walkthroughs and technical answers on PyTorch, Megatron-LM, OneFlow and MindSpore.
 - [Engineering blogs and source readings from 2024 to 2026](readings/2024-2026.md) — 32 dated articles in Chinese and English. Entries are grouped by topic and dated by month.
 
 [PyTorch eager execution and memory](readings/2024-2026.md#pytorch-eager-execution-and-memory) · [PyTorch graph capture and code generation](readings/2024-2026.md#pytorch-graph-capture-and-code-generation) · [Distributed training, precision and recovery](readings/2024-2026.md#distributed-training-precision-and-recovery) · [OneFlow execution and diffusion compilation](readings/2024-2026.md#oneflow-execution-and-diffusion-compilation) · [Attention, KV caches and inference runtimes](readings/2024-2026.md#attention-kv-caches-and-inference-runtimes) · [MindSpore inference and distributed execution](readings/2024-2026.md#mindspore-inference-and-distributed-execution)
