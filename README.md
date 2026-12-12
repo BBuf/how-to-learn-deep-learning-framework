@@ -20,6 +20,8 @@ This repository collects resources and notes about PyTorch, OneFlow, TorchScript
 
 ## Article collections
 
+- [Ten PyTorch development logs, May–December 2026](readings/graph-boundaries.md) · Run a CPU experiment that separates graph breaks from shape changes, then follow the same question through distributed training and GPU inference.
+
 - [Original PyTorch (49), OneFlow (56) and MindSpore (1) bookmarks](readings/original-collection.md) — Chinese source-reading columns, authors’ sites and early framework design articles.
 - [Framework internals on Zhihu](readings/zhihu-framework-internals.md) — annotated source walkthroughs and technical answers on PyTorch, Megatron-LM, OneFlow and MindSpore.
 - [Engineering blogs and source readings from 2024 to 2026](readings/2024-2026.md) — 32 dated articles in Chinese and English. Entries are grouped by topic and dated by month.
